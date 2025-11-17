@@ -18,5 +18,11 @@ void bubblesort(int arr[], int n)
 int main()
 {
     int arr[]={64,34,25,12,22};
-    i
+    int n = sizeof(arr)/sizeof(arr[0]);
+    bubblesort(arr, n);
+    cout << "Sorted array: \n";
+    for (int i=0; i<n; i++)
+        cout << arr[i] << " ";
+    cout << endl;
+    return 0;
 }
